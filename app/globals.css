@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "@solana/wallet-adapter-react-ui/styles.css";
+
+@layer base {
+  :root {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 6%;
+    --card-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --primary: 16 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+  }
+
+  body {
+    background-color: #09090b;
+    color: #fafafa;
+    font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+    antialiased: true;
+  }
+}
+
+/* Override wallet-adapter button to match starter kit aesthetic */
+.wallet-adapter-button-trigger {
+  background-color: #f97316 !important;
+  color: #ffffff !important;
+  border-radius: 0.5rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  height: 2.5rem !important;
+  padding: 0 1rem !important;
+  transition: background-color 150ms ease !important;
+}
+
+.wallet-adapter-button-trigger:hover {
+  background-color: #ea580c !important;
+}
